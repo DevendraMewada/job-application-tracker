@@ -596,7 +596,11 @@ The following screenshots demonstrate the application using sample job applicati
 
 ### Demo Video
 
-The demonstration video link will be added before final assessment submission.
+Watch the project demonstration covering CRUD operations,
+dashboard statistics, search, filtering, project architecture,
+and Code0 usage.
+
+[Watch Project Demo Video](https://drive.google.com/file/d/1ZHgYv-HWlcidhnW2EwuuVe8iZ7oh_E9z/view)
 
 ## 16. Known Limitations
 
